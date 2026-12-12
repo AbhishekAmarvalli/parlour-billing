@@ -135,3 +135,7 @@ rm ParlourAdmin-latest.apk
   the monthly backup file is the way to copy data to another phone or keep it safe.
 - The PDF writes money as "Rs 1,74,000" because the standard PDF font has no ₹ sign.
   Excel keeps real numbers (rupees with paise) for the accountant.
+
+## License
+
+MIT - see [LICENSE](./LICENSE).
